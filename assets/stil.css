@@ -740,7 +740,7 @@ sub { font-size: 0.7em; vertical-align: -0.15em; line-height: 0; }
   font: 500 clamp(1.15rem, 1.8vw, 1.4rem)/1.4 var(--titel); letter-spacing: -0.01em; color: var(--indigo);
 }
 
-.partner { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid var(--linie); border-left: 1px solid var(--linie); }
+.partner { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid var(--linie); border-left: 1px solid var(--linie); }
 .partner__eintrag {
   display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 18px; text-align: center;
   padding: 32px 18px 24px; border-right: 1px solid var(--linie); border-bottom: 1px solid var(--linie);

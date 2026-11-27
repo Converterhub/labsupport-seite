@@ -94,7 +94,7 @@ node hochladen.mjs      # FTPS nach httpdocs, überschreibt, löscht nichts
 | Gasgeneratoren | **herstellerübergreifend** – aber keine Hersteller nennen, siehe unten |
 | Luftaufbereitung | SMC |
 | Ionisation | SMC |
-| Kühlung | ATC (Durchlaufkühler), Hexid Kühlflüssigkeit – Vertrieb europaweit |
+| Kühlung | ATC (Durchlaufkühler und Hexid Kühlflüssigkeit) – Vertrieb europaweit. **Hexid ist ein Produkt von ATC, kein eigener Partner** – kein eigenes Logo, keine eigene Partnerkachel |
 
 - Die Gasgeneratoren sollen auf der Startseite **herausstechen**.
 - **Partner stehen gesammelt im Partnerblock der Startseite**, nicht bei den
