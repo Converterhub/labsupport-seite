@@ -78,6 +78,9 @@ node hochladen.mjs      # FTPS nach httpdocs, überschreibt, löscht nichts
 - **Partnerlogos nur einfarbig** (Indigo auf hell, Weiß auf dunkel), nie mit
   weißem Kasten. Neue Logos mit `node logos-einfarbig.cjs` umrechnen
   (braucht `sharp`). Breite Logos optisch angleichen (`--f` in `stil.css`).
+  **Ausnahme (Wunsch Dietmar, 27. 11. 2026):** Im Partnerblock der Startseite
+  stehen SMC, LNI und HORIBA in den Originalfarben (`smc.svg`, `lni.png`,
+  `horiba.svg`, Klasse `partner__farbe`). In den Seitenköpfen bleiben sie weiß.
 - **Fotos im Auftakt als Indigo-Duoton**, damit das LS davor leuchtet.
 - Das **LS zeichnet sich im Auftakt selbst** (SVG-Maske entlang der
   Strichmitte, Pfade in `seiten/index.html`). Bei „weniger Bewegung“ steht

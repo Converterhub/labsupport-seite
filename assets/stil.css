@@ -754,8 +754,10 @@ sub { font-size: 0.7em; vertical-align: -0.15em; line-height: 0; }
 /* Optisch gleich groß: breite Logos niedriger, damit jedes etwa gleich viel Fläche bekommt */
 img[src*="/atc-"] { --f: .72; }
 img[src*="/agilent-"] { --f: .86; }
-img[src*="/horiba-"] { --f: .58; }
+img[src*="/horiba"] { --f: .58; }
 .partner__wort--indigo { color: var(--indigo); }
+/* SMC, LNI und HORIBA auf Wunsch in den Originalfarben, nicht abgeschwächt */
+.partner__eintrag img.partner__farbe { opacity: 1; }
 .partner__wort--weiss { color: var(--weiss); }
 .partner__eintrag span { font: 500 .72rem/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
 
